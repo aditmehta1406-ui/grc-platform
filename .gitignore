@@ -1,0 +1,53 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+
+# Encryption keys, private certificates & local encrypted vault
+backend/storage_files/
+*.fernet.key
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+
+# Local databases & test artifacts
+*.db
+*.sqlite
+*.sqlite3
+test_*_storage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+coverage/
+
+# Logs & temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
